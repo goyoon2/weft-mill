@@ -11,20 +11,20 @@
     "review",
     "claude"
   ],
-  "latest": "1.58.5.0",
+  "latest": "1.106.3.0",
   "clis": [
     "claude-code"
   ],
   "versions": [
     {
-      "version": "1.58.5.0",
+      "version": "1.106.3.0",
       "spools": [
         {
           "cli": "claude-code",
           "scope": "global",
-          "url": "spools/gstack/1.58.5.0/claude-code.global.spool.tgz",
-          "spoolSha": "sha256:be9491f8e92f3f5ed16a9fee7e2db9665387fcf72d919227a4156542fee7d113",
-          "spoolJsonSha": "sha256:b515315251364d66179e5774140e31809ed695271bd9f8ef09388800deace2aa"
+          "url": "spools/gstack/1.106.3.0/claude-code.global.spool.tgz",
+          "spoolSha": "sha256:f0224d1a9f2066ae6a617128885f380a7e50edaa3bfdc0525fc7160ae3e3b387",
+          "spoolJsonSha": "sha256:8d4fbd8ca05a420299629929ac1e04a137805c89cbabde713ef7cc307c62f7d3"
         }
       ]
     }
