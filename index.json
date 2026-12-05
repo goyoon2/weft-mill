@@ -1994,27 +1994,27 @@
         "code-review",
         "productivity"
       ],
-      "latest": "4.8.3",
+      "latest": "5.3.3",
       "clis": [
         "claude-code"
       ],
       "versions": [
         {
-          "version": "4.8.3",
+          "version": "5.3.3",
           "spools": [
             {
               "cli": "claude-code",
               "scope": "global",
-              "url": "spools/ponytail/4.8.3/claude-code.global.spool.tgz",
-              "spoolSha": "sha256:87a024a54268a5644d825863d5f257e1d67117f50943b08714d5f0ce0a3c20cb",
-              "spoolJsonSha": "sha256:08232c0f5b213603b4b159008054b1e5ab45170913c24797061f8137f298b595"
+              "url": "spools/ponytail/5.3.3/claude-code.global.spool.tgz",
+              "spoolSha": "sha256:6ed33cf6f5fa164abd61441dc8b1fa3fb4bd2be519ddfbe00f7e1568323849b7",
+              "spoolJsonSha": "sha256:1d36c38db7b4d848dc54ea049c69f40a9f9e7a18e83db681129e336e1ba356b3"
             },
             {
               "cli": "claude-code",
               "scope": "local",
-              "url": "spools/ponytail/4.8.3/claude-code.local.spool.tgz",
-              "spoolSha": "sha256:5bdd503123ffa6a53484964771b0a7381442bf8d67b09cb9efe232caf438492b",
-              "spoolJsonSha": "sha256:185d58e545aa9fc24cd437b32b1b53c1fb960ead0b335b28a6f345bcf788651e"
+              "url": "spools/ponytail/5.3.3/claude-code.local.spool.tgz",
+              "spoolSha": "sha256:834b064f54e9f55329803caff9506b8e6b7faae43c22f956fff42936586dd3f4",
+              "spoolJsonSha": "sha256:72e046aad65146d635463f39adbc444b3d1cb186e0890884dd08f01653bdf804"
             }
           ]
         }
