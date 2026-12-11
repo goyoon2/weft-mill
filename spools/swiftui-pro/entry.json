@@ -10,7 +10,7 @@
     "code-review",
     "skill"
   ],
-  "latest": "1.1.0",
+  "latest": "2.0.0",
   "clis": [
     "claude-code",
     "codex",
@@ -20,77 +20,77 @@
   ],
   "versions": [
     {
-      "version": "1.1.0",
+      "version": "2.0.0",
       "spools": [
         {
           "cli": "claude-code",
           "scope": "global",
-          "url": "spools/swiftui-pro/1.1.0/claude-code.global.spool.tgz",
-          "spoolSha": "sha256:ccb96926614ceffb69cf3d5977e49e9f993e6281bb40882dbd90a41b37c43e49",
-          "spoolJsonSha": "sha256:604c3d9b5e7ebb6d91ed733cdae9dcfb3b1c60d9e1ae42477cc3b7a783b91d2b"
+          "url": "spools/swiftui-pro/2.0.0/claude-code.global.spool.tgz",
+          "spoolSha": "sha256:5370009d3ec6cef6bc14474db3e6e840efeb413971d7a4e18a3604c25d6bf929",
+          "spoolJsonSha": "sha256:9cd6e94eee686aed327d098b888a2f027a90d156c844eee15b6988926ff13250"
         },
         {
           "cli": "claude-code",
           "scope": "local",
-          "url": "spools/swiftui-pro/1.1.0/claude-code.local.spool.tgz",
-          "spoolSha": "sha256:bbaea5c5f2be7e473f89bf1fca27c7e43e6c58329ca6b099524f0fb1f1fab709",
-          "spoolJsonSha": "sha256:4d47a442c52f1aa0fcf6a222a8c40b244e425dfddd0ff8e5f20ead79752cc81e"
+          "url": "spools/swiftui-pro/2.0.0/claude-code.local.spool.tgz",
+          "spoolSha": "sha256:81cc75853df3a233987393508edd4e358b727ec1db9c9bfdbc677e7d1faf6c1e",
+          "spoolJsonSha": "sha256:9d8e40bff48fcbde695267ef6a1e2b2830348d10f67b402f832f5818c32c9f7f"
         },
         {
           "cli": "codex",
           "scope": "global",
-          "url": "spools/swiftui-pro/1.1.0/codex.global.spool.tgz",
-          "spoolSha": "sha256:167abdd286b59c150e66b541708807352679e476b727e6c3ecde507af9a8dee2",
-          "spoolJsonSha": "sha256:315da94ff4129486a10428256a9ff6d814dfe1643909bb882918e9cce6aced00"
+          "url": "spools/swiftui-pro/2.0.0/codex.global.spool.tgz",
+          "spoolSha": "sha256:9dcc42ebc33bc22abec77b7fddd5bc0034d46b058720d43e0683dee82daf9f24",
+          "spoolJsonSha": "sha256:f64cc9fc819275bba5a06c073812ea0872017c977a8b455f459571bf9c3e1ffe"
         },
         {
           "cli": "codex",
           "scope": "local",
-          "url": "spools/swiftui-pro/1.1.0/codex.local.spool.tgz",
-          "spoolSha": "sha256:d8ec772f0283dcf5cbda3a9b192aad63664d5ab1c4a5e1b191181b72e77095da",
-          "spoolJsonSha": "sha256:7d13092e8e3c0727f1d508943f01e64080b2ba82198f7c39c4401f768bb2348d"
+          "url": "spools/swiftui-pro/2.0.0/codex.local.spool.tgz",
+          "spoolSha": "sha256:6d9c9e361b2d81a541a6d37ba9a6a41364c48553d13764743257e63e2301cb19",
+          "spoolJsonSha": "sha256:8cc584fe061a579a031d7fa818f8074ba03b9ebc54aba042ef1454faa6468ae2"
         },
         {
           "cli": "gemini",
           "scope": "global",
-          "url": "spools/swiftui-pro/1.1.0/gemini.global.spool.tgz",
-          "spoolSha": "sha256:f6a4813a3a222615e6f52a8edb5e9f21fe92a44abe369de4105398ba44db3975",
-          "spoolJsonSha": "sha256:a731edda2eb6439c8df930879057fde92b84c9ab95a15b6690a409d6e77b36ed"
+          "url": "spools/swiftui-pro/2.0.0/gemini.global.spool.tgz",
+          "spoolSha": "sha256:fc86aac8d5ec8d8b0f42278e2811ab82c606daaff223b6f3a01fb7352719b7c2",
+          "spoolJsonSha": "sha256:991138777ce52240e4adb025b709b287024259190492b382d7ee16e26a5aa7b4"
         },
         {
           "cli": "gemini",
           "scope": "local",
-          "url": "spools/swiftui-pro/1.1.0/gemini.local.spool.tgz",
-          "spoolSha": "sha256:41d2989be5a0226d34d2043c30e0620abf8b80fc11a13608a3a39f718e9c9796",
-          "spoolJsonSha": "sha256:d6f4a503860112171f1f3fdd81dbb94701a86c2cf7ed4aae12968cde4cb56fcb"
+          "url": "spools/swiftui-pro/2.0.0/gemini.local.spool.tgz",
+          "spoolSha": "sha256:10ea55c141409c288afe5fd484c8f0b73cd56fb9e5357dbd51fa607687417bbf",
+          "spoolJsonSha": "sha256:60222c7c8872854e254fac9611421706c20ba5594735d01613abeb646a5e2400"
         },
         {
           "cli": "opencode",
           "scope": "global",
-          "url": "spools/swiftui-pro/1.1.0/opencode.global.spool.tgz",
-          "spoolSha": "sha256:d912f8cf6cf29cee9c5a0150833db2ae0389a48ef2a0668f8de862a04347bee0",
-          "spoolJsonSha": "sha256:6e6c162b6c97146a3dc2cd5f6b04df8d24d0b0b6c64516e88fcff81483801663"
+          "url": "spools/swiftui-pro/2.0.0/opencode.global.spool.tgz",
+          "spoolSha": "sha256:62605eed9fa4a413740eb157e8cfbae8c2b4325ed08b866a94b53c636c455a8a",
+          "spoolJsonSha": "sha256:f44bc38bea7a01405c744105302d72e01c5087cf7164d1b87e5593f57da3028d"
         },
         {
           "cli": "opencode",
           "scope": "local",
-          "url": "spools/swiftui-pro/1.1.0/opencode.local.spool.tgz",
-          "spoolSha": "sha256:60c54505e6025707a52d3638fe62d312ae8d95d3f1ef43c6c5bceabdea9959a3",
-          "spoolJsonSha": "sha256:f78f5efd079c6875820d060c52a99537b03f2bb5da56ffa60c4cd6d88760059a"
+          "url": "spools/swiftui-pro/2.0.0/opencode.local.spool.tgz",
+          "spoolSha": "sha256:2572c38388de07608d5c6b59d5a0d631f2b890e6e17600d85fc1abd7102b1ffe",
+          "spoolJsonSha": "sha256:23a037c1f0e33707766d7413ba149b465229e655e50bcf04c71591c64cacb9ec"
         },
         {
           "cli": "cursor",
           "scope": "global",
-          "url": "spools/swiftui-pro/1.1.0/cursor.global.spool.tgz",
-          "spoolSha": "sha256:82ed71c2579bc8ce6f53dc0fa469a80b4c22729f81235bf5223c15b7fed430a6",
-          "spoolJsonSha": "sha256:ecd3ead29b2df9151bf9e41fcfef6af06a8b2ff048a9ec47d4177e52f75fd3ea"
+          "url": "spools/swiftui-pro/2.0.0/cursor.global.spool.tgz",
+          "spoolSha": "sha256:d9132fcd5efdd6bb9fa1c2981b00bbb164c9592ed4738bf6f4f31a814a992eae",
+          "spoolJsonSha": "sha256:3953a52b25f7dd431bb753eec83ff81561a0c4d2bec87f89507ff4128b62047d"
         },
         {
           "cli": "cursor",
           "scope": "local",
-          "url": "spools/swiftui-pro/1.1.0/cursor.local.spool.tgz",
-          "spoolSha": "sha256:d583152c4565f2302e04846f4e9ecb90df7ba73d8a43b1e0d05c3b7a58c443d1",
-          "spoolJsonSha": "sha256:94433e9f4b125698c511411629872a5c99db8b7c0e098eb0bf220d2d566c2c93"
+          "url": "spools/swiftui-pro/2.0.0/cursor.local.spool.tgz",
+          "spoolSha": "sha256:0e7e70921bfe0428dfb371412b5b7c05516632d33b2dac9a7f7d56451bdec047",
+          "spoolJsonSha": "sha256:3ee2537b77d4a0eb4985065841211bad4099e88e91318cf57e304e4c2dc10fc9"
         }
       ]
     }
