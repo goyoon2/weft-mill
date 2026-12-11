@@ -11,7 +11,7 @@
     "planning",
     "productivity"
   ],
-  "latest": "1.0.1",
+  "latest": "1.3.2",
   "clis": [
     "claude-code",
     "codex",
@@ -21,77 +21,77 @@
   ],
   "versions": [
     {
-      "version": "1.0.1",
+      "version": "1.3.2",
       "spools": [
         {
           "cli": "claude-code",
           "scope": "global",
-          "url": "spools/mattpocock-skills/1.0.1/claude-code.global.spool.tgz",
-          "spoolSha": "sha256:23f8456e8bff84768b77a755e9ad491a88f2df1af6108add28915445e6f4eb48",
-          "spoolJsonSha": "sha256:51dfd3669028cd7c3721eb56ce18bc9d37bbc1b2e87da7b9452643f21c27c1a6"
+          "url": "spools/mattpocock-skills/1.3.2/claude-code.global.spool.tgz",
+          "spoolSha": "sha256:be9ee225e3d50fe806162fe777726a14cbad62a2ce530c82f6e99ab4891d37ad",
+          "spoolJsonSha": "sha256:d8637b07e0e6bce0f584df8d7196577bb7316b7c7ce9301bf4b0a0a0b4578165"
         },
         {
           "cli": "claude-code",
           "scope": "local",
-          "url": "spools/mattpocock-skills/1.0.1/claude-code.local.spool.tgz",
-          "spoolSha": "sha256:acd630af95ce24e5cdfa5936f62f299c3a6a99e4e3c3cbbb54cc625a07db773b",
-          "spoolJsonSha": "sha256:076c57f45624958600642663eeb6311516d6cd385fa0661cf538d76eaec10299"
+          "url": "spools/mattpocock-skills/1.3.2/claude-code.local.spool.tgz",
+          "spoolSha": "sha256:19545e127396bfa60f069de232b242cfd950047ea205a911dccb10b2a05d377d",
+          "spoolJsonSha": "sha256:82c7d1882f436231d072db43b9ce47c4dcdef18dc02f27a5843391617639de2c"
         },
         {
           "cli": "codex",
           "scope": "global",
-          "url": "spools/mattpocock-skills/1.0.1/codex.global.spool.tgz",
-          "spoolSha": "sha256:c7de12ce05a5f8ace12527503263708d358eeab6f740f50392af88a48cc617ed",
-          "spoolJsonSha": "sha256:18ac70c5942024cae5538d5f2700ae573ea7afc7591855ceadfeed3632f69e11"
+          "url": "spools/mattpocock-skills/1.3.2/codex.global.spool.tgz",
+          "spoolSha": "sha256:eb12bb17958bdb1d1f0537e53cbf2ff3a9813dcf3fcd3ae7ef895e479b8b258e",
+          "spoolJsonSha": "sha256:936dd06c9bccd867253dd1da8a9837336b6f4ae399957a63bc77184d52a7a880"
         },
         {
           "cli": "codex",
           "scope": "local",
-          "url": "spools/mattpocock-skills/1.0.1/codex.local.spool.tgz",
-          "spoolSha": "sha256:4c8582b1d84321cbe0b56849e89532642e05dd37e2385987205b30d900c54448",
-          "spoolJsonSha": "sha256:019efe3a5445e2457e51cfbd1463fb1ef207cb6138d02fba21789683843810be"
+          "url": "spools/mattpocock-skills/1.3.2/codex.local.spool.tgz",
+          "spoolSha": "sha256:bb000aadd1a268c377516118b22503fdb8b61b06a209e9f04f2c43a4392a61cc",
+          "spoolJsonSha": "sha256:0e5979cc90f00586ae60c45ab5fbed93b46a1b1ee60bb892759e3dd41dcbf7fa"
         },
         {
           "cli": "gemini",
           "scope": "global",
-          "url": "spools/mattpocock-skills/1.0.1/gemini.global.spool.tgz",
-          "spoolSha": "sha256:7ebcf87fe7dc6016b6f5484ff96f5ed65db9b515f05934df6e3a520b95347953",
-          "spoolJsonSha": "sha256:446426c2755bd4ba6866ba6c29a30fd1070d6736232ada3bf08db8729a48ad96"
+          "url": "spools/mattpocock-skills/1.3.2/gemini.global.spool.tgz",
+          "spoolSha": "sha256:09e08a3d6c4085e5322196a1f003402b868ee6a6cbb97ab107e851b467e96ae7",
+          "spoolJsonSha": "sha256:281f2a60ac03097185f7e958e3ae5afcb248f6c65ec0487234802bee60b2c76f"
         },
         {
           "cli": "gemini",
           "scope": "local",
-          "url": "spools/mattpocock-skills/1.0.1/gemini.local.spool.tgz",
-          "spoolSha": "sha256:c12e80e1c759720868911df97e7865097d15ce94d1d9c5e8f5441ef8640adf91",
-          "spoolJsonSha": "sha256:0bdcb4615993acd776e0f8f1e71cfc3b386c1347984441b4ee10f1d4078c72db"
+          "url": "spools/mattpocock-skills/1.3.2/gemini.local.spool.tgz",
+          "spoolSha": "sha256:6594aa5d45887bd9fd879b27d2f6e2e480db3546e5ec3ffd5dbdfdb705ff7363",
+          "spoolJsonSha": "sha256:08cede5950e8631f77ba35f6b1b49b45a87b5b1fa85f1399670d53fdc9516a6e"
         },
         {
           "cli": "opencode",
           "scope": "global",
-          "url": "spools/mattpocock-skills/1.0.1/opencode.global.spool.tgz",
-          "spoolSha": "sha256:b54e7a942cd4b0b18ae1d5d00a8b60b662dcc725393cc6bad2c73e5d0c10d7e0",
-          "spoolJsonSha": "sha256:19b993fcb0346ca88a8b74cd4f7f10d91f87d0f2e5128fdd7978259ebcc901c1"
+          "url": "spools/mattpocock-skills/1.3.2/opencode.global.spool.tgz",
+          "spoolSha": "sha256:dd1a8c63bba4011b6749d14975c623693cad0cd7d9029af8a58e89c837a90d71",
+          "spoolJsonSha": "sha256:e4a2b3dcdc5384c1cf637aea49cd6921110999c23c0d89db466bc90d4f601059"
         },
         {
           "cli": "opencode",
           "scope": "local",
-          "url": "spools/mattpocock-skills/1.0.1/opencode.local.spool.tgz",
-          "spoolSha": "sha256:8ec8fdcb801674c561bcd6914523d3158d2a4a57dcf40807ab17878c5df41f2f",
-          "spoolJsonSha": "sha256:bb125f7dee36ff2c0ba12053f973886b42c1b35cd7e01f7298b3ab25a6b53f1f"
+          "url": "spools/mattpocock-skills/1.3.2/opencode.local.spool.tgz",
+          "spoolSha": "sha256:566fa0b54e4fb61964ff2b1146668a56f10fa36d8e740673aef38743a6e97cb0",
+          "spoolJsonSha": "sha256:745ffc42861b0486c03fed7cc149fe742388c57a92370c0ba3565e66afac89f3"
         },
         {
           "cli": "cursor",
           "scope": "global",
-          "url": "spools/mattpocock-skills/1.0.1/cursor.global.spool.tgz",
-          "spoolSha": "sha256:699d3b4f7b72aa5a169db4d428aa0a5dda70fc2ab5e3e7fb520c4768abc21196",
-          "spoolJsonSha": "sha256:69f2459b13c04116c506de9d13e01c7bb56afcb8df13a0d608d96e4786d98128"
+          "url": "spools/mattpocock-skills/1.3.2/cursor.global.spool.tgz",
+          "spoolSha": "sha256:a518fb5e5a693ce71456616cbca882cd0d76230cd1036cb1bf5bcca5a58c5485",
+          "spoolJsonSha": "sha256:1976afffc0dd4211bf21f957107b98db7169e868376a91ccad2532ceed90606d"
         },
         {
           "cli": "cursor",
           "scope": "local",
-          "url": "spools/mattpocock-skills/1.0.1/cursor.local.spool.tgz",
-          "spoolSha": "sha256:c7f75e764a8081c9afb5b11e63d9d4c2ef254797d56fdc72cc30df725e41a2fb",
-          "spoolJsonSha": "sha256:57e52e2ef8d2ee746234a4cecf2bf20c51450b6c38ecaf779e75f26f7fbb4f81"
+          "url": "spools/mattpocock-skills/1.3.2/cursor.local.spool.tgz",
+          "spoolSha": "sha256:64f824d311916d0e53fb090bf530dcdc7323b415ca4e6440e01798db4713f2ae",
+          "spoolJsonSha": "sha256:16f046e80c9f71d7b75fc862c3fde08fa974437ae2ac2d6336171e2ae863ba3b"
         }
       ]
     }
