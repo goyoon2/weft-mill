@@ -10,7 +10,7 @@
     "workflow",
     "context-engineering"
   ],
-  "latest": "3.1.3",
+  "latest": "3.34.1",
   "clis": [
     "claude-code",
     "codex",
@@ -20,77 +20,77 @@
   ],
   "versions": [
     {
-      "version": "3.1.3",
+      "version": "3.34.1",
       "spools": [
         {
           "cli": "claude-code",
           "scope": "global",
-          "url": "spools/planning-with-files/3.1.3/claude-code.global.spool.tgz",
-          "spoolSha": "sha256:a6167343be06fbe9807b2d54fec9c44f7b4107422fa47b0a81ed6018f4869be4",
-          "spoolJsonSha": "sha256:28f84f9317ab14988adda207f49e0f4b1c52904987fe6624bb3c0c83b11833f0"
+          "url": "spools/planning-with-files/3.34.1/claude-code.global.spool.tgz",
+          "spoolSha": "sha256:b918990f47e6c5d16042d9a3a83079b228753e39a14abb66fa511539e5fdb8a8",
+          "spoolJsonSha": "sha256:8ed54ba9280764482d8473d30ea6ef7ff9dc79f7504f04654b886d40a4056a16"
         },
         {
           "cli": "claude-code",
           "scope": "local",
-          "url": "spools/planning-with-files/3.1.3/claude-code.local.spool.tgz",
-          "spoolSha": "sha256:4ee4cf5a774a463e12afb6416d764c6727789e7798af19288151049ca3b50291",
-          "spoolJsonSha": "sha256:46a8029416638256611f732ce954720aeb8a5a9d8097b3fdc17aae9953f7d409"
+          "url": "spools/planning-with-files/3.34.1/claude-code.local.spool.tgz",
+          "spoolSha": "sha256:adfdc5ec4047de5a7034b258133c8b567976c3f1a4bc3e1242ed973052d38fb3",
+          "spoolJsonSha": "sha256:4c936ce19044dd20809ef1f3ee741dcd2271e7c37e241add7fda562c77850771"
         },
         {
           "cli": "codex",
           "scope": "global",
-          "url": "spools/planning-with-files/3.1.3/codex.global.spool.tgz",
-          "spoolSha": "sha256:52b26e8448ce8433f63a2ffb571206235272ac6f381452014d7d2236a09d1e08",
-          "spoolJsonSha": "sha256:3570af4836cda1044435b10f94c1be9f9d50e11e31679f6fff770e7d150bfc19"
+          "url": "spools/planning-with-files/3.34.1/codex.global.spool.tgz",
+          "spoolSha": "sha256:d254f6dcb3a8fa1ae5275a8810e24123ce528eb6540fd2800ac03620d25aa9fe",
+          "spoolJsonSha": "sha256:023d9a44be52358b874befea399d60987d4c082976feaa200efb90b89ffb8efb"
         },
         {
           "cli": "codex",
           "scope": "local",
-          "url": "spools/planning-with-files/3.1.3/codex.local.spool.tgz",
-          "spoolSha": "sha256:21860b8b2145a9033a9facbde3dc791e022bc57841e7f56c243732d5d0b000f0",
-          "spoolJsonSha": "sha256:ac30738e0669147eac74eb453adee962df21de5672b16b40b05abdcb0b20c480"
+          "url": "spools/planning-with-files/3.34.1/codex.local.spool.tgz",
+          "spoolSha": "sha256:1eae8dbed888855f1bb95fec49c7e17eab363781e9736ac31981ee75294b19db",
+          "spoolJsonSha": "sha256:4e3b097529170bada11762926b65873f401aaf65c48d0d04a6da33b24c60c654"
         },
         {
           "cli": "gemini",
           "scope": "global",
-          "url": "spools/planning-with-files/3.1.3/gemini.global.spool.tgz",
-          "spoolSha": "sha256:9dee6aa7d8801cdc6cc95e0e68268bad9a3fecc09b8991867550b912afbf4037",
-          "spoolJsonSha": "sha256:bc817bb6d9afbd7c59df9abf12b53941f3f20a0bcb49f4ed5c55b401777a73b7"
+          "url": "spools/planning-with-files/3.34.1/gemini.global.spool.tgz",
+          "spoolSha": "sha256:aa95cbe47725d1781ea77870b6e65dff7e93c601b56e50031e3d13a7baca7215",
+          "spoolJsonSha": "sha256:7b200d68b5d5ded4297d9f7662e5accc45d0f5f924fb015309c2211e323040c1"
         },
         {
           "cli": "gemini",
           "scope": "local",
-          "url": "spools/planning-with-files/3.1.3/gemini.local.spool.tgz",
-          "spoolSha": "sha256:f8d5e235aecfba7b54b2358cb9389a2365ef5459f1de41b052f30473ef40ca45",
-          "spoolJsonSha": "sha256:e23f83228da74998ba1a99249f7f59cce0276b36104b1dc30f7eb8dc91138cb3"
+          "url": "spools/planning-with-files/3.34.1/gemini.local.spool.tgz",
+          "spoolSha": "sha256:226b890516ec324d2ee461d989e617977d9838607aa4505e565a5afdf3651558",
+          "spoolJsonSha": "sha256:3698e002b62975ec4bb12fb6a15b2322f29892cda300d824c9a7ad2147403436"
         },
         {
           "cli": "cursor",
           "scope": "global",
-          "url": "spools/planning-with-files/3.1.3/cursor.global.spool.tgz",
-          "spoolSha": "sha256:d054ffb617d87023a7973d0e4007c848bff9b19598b3a6d2a03fc0e60e98eda2",
-          "spoolJsonSha": "sha256:0302eea9d29360096bb03f7fc5acf4867ed33e5dad264537d223a2244857e1d5"
+          "url": "spools/planning-with-files/3.34.1/cursor.global.spool.tgz",
+          "spoolSha": "sha256:5e49b15f65827e965e3d2ae0cdcdb53997e04a410e5c1b15016cd443dd3e5f10",
+          "spoolJsonSha": "sha256:c9b34ffec79e9a3a94d07e791b74ca4f7d95f86ad0e8f5eca7ae755f99f4d107"
         },
         {
           "cli": "cursor",
           "scope": "local",
-          "url": "spools/planning-with-files/3.1.3/cursor.local.spool.tgz",
-          "spoolSha": "sha256:dc544180e6db404407fde881e47ac241eefdd9f82547e2872e00acdaea51a715",
-          "spoolJsonSha": "sha256:7c88f9c1ab6568e8e499682f44779dd76b2c469fda8c7301bb794508bed0d30a"
+          "url": "spools/planning-with-files/3.34.1/cursor.local.spool.tgz",
+          "spoolSha": "sha256:74d224f0c5feb91aa39416afff942c8df18e606524d97e8c88b30c5a677aef5a",
+          "spoolJsonSha": "sha256:72bebab0d37a280462fcdf4f1b3fb73163195b903d3aaba6c9074c93f996d4da"
         },
         {
           "cli": "opencode",
           "scope": "global",
-          "url": "spools/planning-with-files/3.1.3/opencode.global.spool.tgz",
-          "spoolSha": "sha256:5572ad4426fd7daa2c324d9478c75857a0f2e2d54f6393e9f2f87c0d4bb110b3",
-          "spoolJsonSha": "sha256:0b428f29ce52dee27eef08b7f9e0aaf456abb8b326136ba8bf55b284f11967b0"
+          "url": "spools/planning-with-files/3.34.1/opencode.global.spool.tgz",
+          "spoolSha": "sha256:94e288935520a7fc8bf5befd9967379b08db421fcc422ae98e5d6c7921c8fa54",
+          "spoolJsonSha": "sha256:d0a0ff11fb82dcc7e2a0b06acf2a734cafd39e0c656c373856dba5296c9ca196"
         },
         {
           "cli": "opencode",
           "scope": "local",
-          "url": "spools/planning-with-files/3.1.3/opencode.local.spool.tgz",
-          "spoolSha": "sha256:f1040dedd83048cb9a8cc60ccd8044faa048b3e622b3a3e06aa4e9c55417c6e0",
-          "spoolJsonSha": "sha256:3d393824f61137e6ffb0f57ed407750f78a2b61655313c6297e57694aa28ec33"
+          "url": "spools/planning-with-files/3.34.1/opencode.local.spool.tgz",
+          "spoolSha": "sha256:5fcc884632a2a270cbf663e115a6450777e3a203a925d9170ee50ffb1202fd8c",
+          "spoolJsonSha": "sha256:906947ca3f6fc507337cf3dde5b04fa5bf19db40ab19348734af7c80a7a4f455"
         }
       ]
     }
