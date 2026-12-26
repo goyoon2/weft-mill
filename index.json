@@ -2130,7 +2130,7 @@
         "data-analysis",
         "machine-learning"
       ],
-      "latest": "2.53.0",
+      "latest": "2.72.0",
       "clis": [
         "claude-code",
         "codex",
@@ -2140,77 +2140,77 @@
       ],
       "versions": [
         {
-          "version": "2.53.0",
+          "version": "2.72.0",
           "spools": [
             {
               "cli": "claude-code",
               "scope": "global",
-              "url": "spools/scientific-agent-skills/2.53.0/claude-code.global.spool.tgz",
-              "spoolSha": "sha256:e2a76ca0f62c56ba5efed21986bce651d73ea64a09572d4d28befabb2b95d90a",
-              "spoolJsonSha": "sha256:f19035416f9f20ae9c2f0a208f2716c4c5c441c1aac5a35422f1533be7c5e146"
+              "url": "spools/scientific-agent-skills/2.72.0/claude-code.global.spool.tgz",
+              "spoolSha": "sha256:90564362e1728dbcef84bd68cf40dcf941967a8e1e78189dbf2353a5335ad3b0",
+              "spoolJsonSha": "sha256:3b71a73a0891618854a515d1ad6b7072faadfe3b0f9ba1e3c881a4081cd85c5f"
             },
             {
               "cli": "claude-code",
               "scope": "local",
-              "url": "spools/scientific-agent-skills/2.53.0/claude-code.local.spool.tgz",
-              "spoolSha": "sha256:6a47a0e39547a5fc53430150de9758433faf6ba927a0ed58582e8332698cc434",
-              "spoolJsonSha": "sha256:c105e9465a77f35a999d6b6fc0ef72539c1317f0bbd365b23243ab58d7b0a900"
+              "url": "spools/scientific-agent-skills/2.72.0/claude-code.local.spool.tgz",
+              "spoolSha": "sha256:8b464355c4a2f818c82e76bbadc97235e8a2cf9d1b5f0ee7d3dd0b86e19ffec0",
+              "spoolJsonSha": "sha256:e4198b37485230a6162d17bb1d37c6b67f71289e9101ddbef63bdba1e62a9b03"
             },
             {
               "cli": "codex",
               "scope": "global",
-              "url": "spools/scientific-agent-skills/2.53.0/codex.global.spool.tgz",
-              "spoolSha": "sha256:15eff4bb0d763632c6c815158682ee7343da65275f111079ea0c1d1b0c452d50",
-              "spoolJsonSha": "sha256:76339067a004e238f5dfe566efa2524eaa79917ccf5adcb2d21b94327c93c0ab"
+              "url": "spools/scientific-agent-skills/2.72.0/codex.global.spool.tgz",
+              "spoolSha": "sha256:f0bcd87c9e45c61b32342089be725251d5a0e224295e796c47352d52e9366034",
+              "spoolJsonSha": "sha256:9ec28bb0b0c15a7be3420cc7defc938c2d235479941a2cedcb56e98ef2de5f9e"
             },
             {
               "cli": "codex",
               "scope": "local",
-              "url": "spools/scientific-agent-skills/2.53.0/codex.local.spool.tgz",
-              "spoolSha": "sha256:ba25e8152d1ed4126ff6e340bee4346206369713ab054cf67a95e570c262e8fe",
-              "spoolJsonSha": "sha256:a6f857a1b5d33efcab2a43f80379c00f322a3786ab1e33cc37a9e3bac24fb879"
+              "url": "spools/scientific-agent-skills/2.72.0/codex.local.spool.tgz",
+              "spoolSha": "sha256:31b44bda18cbba74b5d19963e2d338ee3882db0bbed251c864fcbdd5f192ab61",
+              "spoolJsonSha": "sha256:9665cb5352aa1209378896223daf4b67ea962a73c7858481a2e47f33582b08fa"
             },
             {
               "cli": "gemini",
               "scope": "global",
-              "url": "spools/scientific-agent-skills/2.53.0/gemini.global.spool.tgz",
-              "spoolSha": "sha256:e6456c566b611565821a97c7d3a95f9b17c03ca325c4e87273c588161f8cb706",
-              "spoolJsonSha": "sha256:aa74e1f87c7a39a8b1bd74ff5f6dd465a089121a3e3ea91a403cc2479bfe9ed6"
+              "url": "spools/scientific-agent-skills/2.72.0/gemini.global.spool.tgz",
+              "spoolSha": "sha256:53f1071d9b05dfed9ea698ca9db836bd2e03cc1a8f6a32a9bf81d33c8d54f4a0",
+              "spoolJsonSha": "sha256:65fe62a406ce8bbdff95e04c847dd6731b514dad9e4afc23353c60f0aadb0cf4"
             },
             {
               "cli": "gemini",
               "scope": "local",
-              "url": "spools/scientific-agent-skills/2.53.0/gemini.local.spool.tgz",
-              "spoolSha": "sha256:29074af9cc8af942cfe77bbff1dcfd51067bbe4e9947ebd47911c588c9efdbd3",
-              "spoolJsonSha": "sha256:e987b84c4976ae36fa2e1917839cafc11b922c73b4e8a19572ad26047651acba"
+              "url": "spools/scientific-agent-skills/2.72.0/gemini.local.spool.tgz",
+              "spoolSha": "sha256:12e48ac2ed30d1be4397e44fcddafff3a865dd68060a481fdea7b0a54bc57b0c",
+              "spoolJsonSha": "sha256:80d2d3e2805866949d52264e8135035cf44f5c7b827e285006f9d4366c41dc4f"
             },
             {
               "cli": "cursor",
               "scope": "global",
-              "url": "spools/scientific-agent-skills/2.53.0/cursor.global.spool.tgz",
-              "spoolSha": "sha256:b17ed7335f746188a8b3c706af2ce15e19970ff8f0bfec9d33b1ca7a8d4f3702",
-              "spoolJsonSha": "sha256:a95e48bf2daceb9085186ed9b1bcf57d389b1bdcccd2b3cee621277df8f4cab3"
+              "url": "spools/scientific-agent-skills/2.72.0/cursor.global.spool.tgz",
+              "spoolSha": "sha256:780621e4a91e4556b3e15ea5faf34b4750f27db313e43850bf6436dbc8ef9108",
+              "spoolJsonSha": "sha256:4db436853cd77690304698d62d21a44ce0cec49969e48adadedc4b6187fa8a1b"
             },
             {
               "cli": "cursor",
               "scope": "local",
-              "url": "spools/scientific-agent-skills/2.53.0/cursor.local.spool.tgz",
-              "spoolSha": "sha256:3ea00e2a2d6e3f6ca08337cf1115bcc0646bc407a4265eb7c37d98f9caf7f342",
-              "spoolJsonSha": "sha256:483b8636f1bff9180c716ccee506a62c858b6b4d3c5fee5c2f4f29e0391cf30b"
+              "url": "spools/scientific-agent-skills/2.72.0/cursor.local.spool.tgz",
+              "spoolSha": "sha256:f453d1ce9ad00a2d7d56f3ab19f1c1f8efeb775f0ad4be853ec47c2c1d936116",
+              "spoolJsonSha": "sha256:00937c8a40341d5a3cc25987e82c3d115aab951bf6f926b53b9b0fd839ce8682"
             },
             {
               "cli": "opencode",
               "scope": "global",
-              "url": "spools/scientific-agent-skills/2.53.0/opencode.global.spool.tgz",
-              "spoolSha": "sha256:ecfc9b2a12a18e7623d857ad84ee30a3673d89cb11680f26a12b0fbb03463977",
-              "spoolJsonSha": "sha256:330d5b572a29a58279d46d8c07a5155f2b688446696b8bcfec352c117c25499a"
+              "url": "spools/scientific-agent-skills/2.72.0/opencode.global.spool.tgz",
+              "spoolSha": "sha256:79dcbc7427ac17dacca7950da159bf3d681b03f047b6b1d4fc7d92076d0f4894",
+              "spoolJsonSha": "sha256:afbee6e6d9900f56d92921cdf00379ab058a5fbc45eccff5679369632c0e5ecd"
             },
             {
               "cli": "opencode",
               "scope": "local",
-              "url": "spools/scientific-agent-skills/2.53.0/opencode.local.spool.tgz",
-              "spoolSha": "sha256:3b24fe6b171daa6ba998ce396628ee2ecd444d0356bb7a5455d4bf9c16b634bc",
-              "spoolJsonSha": "sha256:e2aa0cc7d509b0100b69ed678fc8fdbf1fe0fa97e852fe3efa4028b3e7806c36"
+              "url": "spools/scientific-agent-skills/2.72.0/opencode.local.spool.tgz",
+              "spoolSha": "sha256:6f167441c2ab89e77ff3669f8ace75bc8d2f6b49b70773fa246708d70fd2b8b5",
+              "spoolJsonSha": "sha256:bfa23a4c8e423a956da1dc0a28d1d37503e4cdc82086e4a62bde9c590c812922"
             }
           ]
         }
