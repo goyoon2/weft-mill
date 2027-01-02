@@ -10,7 +10,7 @@
     "agents",
     "skills"
   ],
-  "latest": "1.4.0",
+  "latest": "1.8.0",
   "clis": [
     "claude-code",
     "gemini",
@@ -20,77 +20,77 @@
   ],
   "versions": [
     {
-      "version": "1.4.0",
+      "version": "1.8.0",
       "spools": [
         {
           "cli": "claude-code",
           "scope": "global",
-          "url": "spools/dotnet-skills/1.4.0/claude-code.global.spool.tgz",
-          "spoolSha": "sha256:70b13077eea5e747b9bb943847b0b2993384766b3301a8091703acf8b55c4fbf",
-          "spoolJsonSha": "sha256:d759a5fa23bee3f6e78785952f1fc784e52198df9538250c75b1761f0029cf17"
+          "url": "spools/dotnet-skills/1.8.0/claude-code.global.spool.tgz",
+          "spoolSha": "sha256:3390e0b907c9c3aff9400ebeac5d92d9635b872796f9ce4acdddbec1a6809dba",
+          "spoolJsonSha": "sha256:4226664814cb217b44e22efc2485779659f2dd71d5a0bb8c5db543ea1554d830"
         },
         {
           "cli": "claude-code",
           "scope": "local",
-          "url": "spools/dotnet-skills/1.4.0/claude-code.local.spool.tgz",
-          "spoolSha": "sha256:269222da0cdc72df3e331a22b119e44b76dc8b66bc053a7706c80d02b4d1e750",
-          "spoolJsonSha": "sha256:16af33843f0bc3c6d5b2d4d4893e3810f67288656be3a2dc35208fdef240d537"
+          "url": "spools/dotnet-skills/1.8.0/claude-code.local.spool.tgz",
+          "spoolSha": "sha256:66f2106804710a5aef62d9791db7431b12c9196df2632568dec0e32349e88966",
+          "spoolJsonSha": "sha256:451f3a28f107a30b991781c720f49074516d791f93dac15475bee92910b00396"
         },
         {
           "cli": "gemini",
           "scope": "global",
-          "url": "spools/dotnet-skills/1.4.0/gemini.global.spool.tgz",
-          "spoolSha": "sha256:a276b7265cf6bb00b8c659243c9ecce72b50505d7354ba1d846128c42964ace9",
-          "spoolJsonSha": "sha256:6a10ddc27960ef6367695ae8b2a55fbce8d1a6d5dcb30bb8cbb868284537d706"
+          "url": "spools/dotnet-skills/1.8.0/gemini.global.spool.tgz",
+          "spoolSha": "sha256:27fb8204a149386b713c82c77b42134f704d471c872e604e1fe4f533d91827d1",
+          "spoolJsonSha": "sha256:c82ffe377a5e16c85fa03abe9b877a0affb5f5b495d8dae6abbabb833a1eb4b9"
         },
         {
           "cli": "gemini",
           "scope": "local",
-          "url": "spools/dotnet-skills/1.4.0/gemini.local.spool.tgz",
-          "spoolSha": "sha256:2deac4b02a98894dd2a1e36720a8abe100ba16d69a563b260e2f5962ab1d561f",
-          "spoolJsonSha": "sha256:a12299885226b0a8522cc832c061bb7895144aca9c851127a14b7ecd81ec3752"
+          "url": "spools/dotnet-skills/1.8.0/gemini.local.spool.tgz",
+          "spoolSha": "sha256:486ed3f7151a1085fdfd493f9baf420e9bad548973b481aee0da5d0cc0e3efba",
+          "spoolJsonSha": "sha256:92a4c9ef19310fa2ed696f8f31e763509c40cefd5718e429b78d249c5610e755"
         },
         {
           "cli": "cursor",
           "scope": "global",
-          "url": "spools/dotnet-skills/1.4.0/cursor.global.spool.tgz",
-          "spoolSha": "sha256:2ba7d14206ef4cb31d2c869496e90bd315664dbcca0ee058af7c5a1e18126522",
-          "spoolJsonSha": "sha256:bf70ef051b4daab437566b57c8b44ab47c30001e64fed37482316278fd56f420"
+          "url": "spools/dotnet-skills/1.8.0/cursor.global.spool.tgz",
+          "spoolSha": "sha256:277d954b845de43097b663c24d0e749a684fbb475a16bda6ffc423e4e875094b",
+          "spoolJsonSha": "sha256:e1c3e4ca7982649cf936af34d599b40e5cbb97819ffa51a1b9ce88e494e2a054"
         },
         {
           "cli": "cursor",
           "scope": "local",
-          "url": "spools/dotnet-skills/1.4.0/cursor.local.spool.tgz",
-          "spoolSha": "sha256:f4a4f1117783ad858358abfde1613d9ce5a418110497be7f672f3fd9814fa41c",
-          "spoolJsonSha": "sha256:98e40955d6f6d1ce0a4fafcf0149d5de62535a5449bf703031f64f6f2aaa8060"
+          "url": "spools/dotnet-skills/1.8.0/cursor.local.spool.tgz",
+          "spoolSha": "sha256:044d8da2401b6d69394635cf284fece576d17ec2447b44da7fd3beed5de24698",
+          "spoolJsonSha": "sha256:19a677d46b7938607ed3fe03b4b757865395bd4579bf36e11b7b5a87b437be8b"
         },
         {
           "cli": "opencode",
           "scope": "global",
-          "url": "spools/dotnet-skills/1.4.0/opencode.global.spool.tgz",
-          "spoolSha": "sha256:f2674e1c6a3e3a18b8950cc15018f62853ae74801f83890c056a1bf58682d0b9",
-          "spoolJsonSha": "sha256:bc0899c534a3a0f954c64b6cfcd3a4c048f3b05468dbc4c7ffa00b7029aa9ad2"
+          "url": "spools/dotnet-skills/1.8.0/opencode.global.spool.tgz",
+          "spoolSha": "sha256:43703ffb7b58d5ed80c9a1a6d00225df29ba4158f096765dd23e529a2663557a",
+          "spoolJsonSha": "sha256:622a42ee57ef2d27a543c075cf09821e3930609f2172725cd972c74472999f8b"
         },
         {
           "cli": "opencode",
           "scope": "local",
-          "url": "spools/dotnet-skills/1.4.0/opencode.local.spool.tgz",
-          "spoolSha": "sha256:2e0520f1e76da85fe727a44276ceb81a8ff08608bae606fefdf087e00336cdf9",
-          "spoolJsonSha": "sha256:d26ba8972659333fc8227623c1f219e7557313917166ea82eca23df2b09b3a74"
+          "url": "spools/dotnet-skills/1.8.0/opencode.local.spool.tgz",
+          "spoolSha": "sha256:ce372dad8f5a12927c630372b4adaf05a88278af3f48dbc932a716328557a3d9",
+          "spoolJsonSha": "sha256:48e2d3d817116a4fb9cf82d1322c330cda3bd010e8af1a2e95a272b0131bc93c"
         },
         {
           "cli": "codex",
           "scope": "global",
-          "url": "spools/dotnet-skills/1.4.0/codex.global.spool.tgz",
-          "spoolSha": "sha256:4ceb3210010a43f5833c9b66764887721f6a169c367817a1961ef034d1e8e5fe",
-          "spoolJsonSha": "sha256:efd256c0e0217ba8b729167b3ca49a27fef5a475509f01f846ae0bd607865d10"
+          "url": "spools/dotnet-skills/1.8.0/codex.global.spool.tgz",
+          "spoolSha": "sha256:b2bc3230b94a5de38aa527c1c9db0eaeb170866fa06fdc207ddfd84f6b2b66ae",
+          "spoolJsonSha": "sha256:bfbc7f94d2874c1d58ae39e0bc04174790784c8e577e7a9f65d312ecf488565b"
         },
         {
           "cli": "codex",
           "scope": "local",
-          "url": "spools/dotnet-skills/1.4.0/codex.local.spool.tgz",
-          "spoolSha": "sha256:7fee423e982deae17fff9571f089efaf380056d66eab190e3e44ce567c664974",
-          "spoolJsonSha": "sha256:62e32e5086a14adf0f6668105c6f385e3af4a942fa804d5003cc8bb00330f6db"
+          "url": "spools/dotnet-skills/1.8.0/codex.local.spool.tgz",
+          "spoolSha": "sha256:1e83ed26416f77453b25c1adcbb58113d9163338e90238cd7f683ef8511ac44a",
+          "spoolJsonSha": "sha256:fac251daf78f3b6c85be09a0db27ebd3877a28269fbaf0027a46ec23989f6c77"
         }
       ]
     }
